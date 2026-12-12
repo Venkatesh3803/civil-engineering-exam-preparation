@@ -101,7 +101,7 @@ hr{border:0; border-top:1px solid var(--line); margin:2rem 0}
 .brand{display:flex; gap:.7rem; align-items:center; color:#fff}
 .brand:hover{color:#fff}
 .brand-mark{width:36px; height:36px; color:#7fc4dd; flex:0 0 auto}
-.brand-text strong{display:block; font-size:.9rem; letter-spacing:.24em; font-weight:600}
+.brand-text strong{display:block; font-size:.9rem; letter-spacing:.24em; font-weight:600; color:#fff}
 .brand-text small{display:block; font-size:.635rem; letter-spacing:.05em; color:#76909e; margin-top:2px}
 
 .rail-nav{display:flex; flex-direction:column; gap:2px; padding:.4rem .6rem}

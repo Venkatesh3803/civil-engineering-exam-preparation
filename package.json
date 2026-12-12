@@ -1,0 +1,17 @@
+{
+  "name": "structura",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "yarn@1.22.22",
+  "description": "STRUCTURA — an interactive civil engineering learning platform for the HMWSSB Manager (Civil) examination.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.3.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}
