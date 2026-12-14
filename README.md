@@ -9,7 +9,9 @@ canvas charts, solved problems, a formula bank and knowledge checks.
 Progress, bookmarks, notes and quiz scores persist in `localStorage`.
 
 Published modules: Simple Stresses & Strains · Compound Bars &
-Temperature Stresses · Shear Force & Bending Moment Diagrams.
+Temperature Stresses · Shear Force & Bending Moment Diagrams ·
+Principal Stresses & Mohr's Circle · Theory of Bending & Bending Stresses ·
+Shear Stress Distribution in Beams · Theory of Torsion · Springs.
 
 ## Run
 
